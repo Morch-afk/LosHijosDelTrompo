@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Los Hijos del Trompo | Tacos 2x1 Diario</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Lobster&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">
+            <h2>🌮 Los Hijos del Trompo</h2> 
+        </div>
+        <ul class="nav-links">
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#promo">La Promo</a></li>
+            <li><a href="#menu">Menú</a></li>
+            <li><a href="#contacto" class="btn-nav">¡Pedir Ya!</a></li>
+        </ul>
+        <div class="burger">
+            <div class="line1"></div>
+            <div class="line2"></div>
+            <div class="line3"></div>
+        </div>
+    </nav>
+
+    <header id="inicio" class="hero">
+        <div class="overlay"></div>
+        <div class="hero-content">
+            <span class="tagline">EL VERDADERO REY DEL PASTOR</span>
+            <h1>¡TACOS 2x1 TODOS LOS DÍAS!</h1>
+            <p>Porque uno nunca es suficiente. Ven a Los Hijos del Trompo y come el doble por el mismo precio.</p>
+            <div class="cta-group">
+                <a href="#menu" class="btn btn-primary">Ver Menú</a>
+                <a href="#contacto" class="btn btn-secondary">Ubicación</a>
+            </div>
+        </div>
+    </header>
+
+    <section id="promo" class="container">
+        <h2>¿Por qué somos los Hijos del Trompo?</h2>
+        <div class="about-content">
+            <div class="about-text">
+                <h3>Carne Marinada 24 Horas</h3>
+                <p>No es cualquier pastor. Nuestra receta secreta de adobo, la piña en su punto exacto y el corte maestro del taquero hacen la diferencia. </p>
+                <p><strong>Nuestra Promesa:</strong> Tacos bien servidos, salsa que sí pica y tortillas recién hechas.</p>
+            </div>
+            <div class="about-img">
+                <img src="img/trompo.png" alt="Trompo de Pastor" class="img-fluid">
+            </div>
+        </div>
+    </section>
+
+    <section id="menu" class="bg-pattern">
+        <div class="container">
+            <h2 class="text-center">El Menú del Pueblo</h2>
+            <div class="services-grid">
+                <div class="card">
+                    <div class="badge">¡ESTRELLA!</div>
+                    <h3>Tacos al Pastor</h3>
+                    <p class="price">2x1 SIEMPRE</p>
+                    <p>Con piña, cebolla, cilantro y su salsita roja. El clásico que no falla.</p>
+                </div>
+                <div class="card">
+                    <h3>Gringas del Patrón</h3>
+                    <p class="price">$45 MXN</p>
+                    <p>Doble tortilla de harina, quesillo derretido y mucha carne al pastor.</p>
+                </div>
+                <div class="card">
+                    <h3>Volcanes Crujientes</h3>
+                    <p class="price">$35 MXN</p>
+                    <p>Tortilla tostada al carbón, queso gratinado y copete de carne.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto" class="container contact-section">
+        <h2>¡Cae a cenar o pide para llevar!</h2>
+        <div class="form-wrapper">
+            <p class="form-intro">Llena este formulario para cotizar eventos o dejarnos tus comentarios.</p>
+            
+            <form action="https://formspree.io/f/xvzqldwd" method="POST">
+                <div class="input-group">
+                    <label>Nombre del Taquero de Corazón</label>
+                    <input type="text" name="nombre" placeholder="Ej. Juan Pérez" required>
+                </div>
+                <div class="input-group">
+                    <label>WhatsApp</label>
+                    <input type="tel" name="telefono" placeholder="Para confirmarte" required>
+                </div>
+                <div class="input-group">
+                    <label>¿Qué se te antoja?</label>
+                    <textarea name="mensaje" rows="4" placeholder="Ej. Cotización para 50 personas..." required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary full-width">Enviar Mensaje</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 Los Hijos del Trompo. | <span style="color: #e67e22;">¡Salsas que pican rico!</span></p>
+    </footer>
+
+    <script>
+        const burger = document.querySelector('.burger');
+        const nav = document.querySelector('.nav-links');
+        const navLinks = document.querySelectorAll('.nav-links li');
+
+        burger.addEventListener('click', () => {
+            nav.classList.toggle('nav-active');
+            burger.classList.toggle('toggle');
+        });
+    </script>
+</body>
+</html>
